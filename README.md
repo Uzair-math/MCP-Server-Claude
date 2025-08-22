@@ -3,6 +3,8 @@
 A lightweight Model Context Protocol (MCP) server that integrates with DuckDuckGo Search.
 This server exposes a tool (duckduckgo_search) that allows AI models (like Claude, ChatGPT, or any MCP client) to perform real-time web searches and return the top search results.
 
+Demo: MCP.jpg
+
 🚀 Features
 
 🌐 Search DuckDuckGo directly from an MCP server.
@@ -110,4 +112,5 @@ Submit a Pull Request 🚀
 📜 License
 
 This project is licensed under the MIT License.
+
 You are free to use, modify, and distribute it.
